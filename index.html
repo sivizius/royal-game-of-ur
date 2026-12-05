@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>The Royal Game of Ur</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <main>
+      <label id="message">Left side begins. Roll the dice below!</label>
+      <button id="dice" onclick="roll_dice()" title="Press to roll the dice">
+        <div class="black" id="die0"></div>
+        <div class="black" id="die1"></div>
+        <div class="black" id="die2"></div>
+        <div class="black" id="die3"></div>
+      </button>
+      <div id="lhs">
+        <div class="start">
+          <button class="lhs" onclick="move_piece(this)">L</button>
+          <button class="lhs" onclick="move_piece(this)">L</button>
+          <button class="lhs" onclick="move_piece(this)">L</button>
+          <button class="lhs" onclick="move_piece(this)">L</button>
+          <button class="lhs" onclick="move_piece(this)">L</button>
+          <button class="lhs" onclick="move_piece(this)">L</button>
+          <button class="lhs" onclick="move_piece(this)">L</button>
+        </div>
+        <div class="finished">
+        </div>
+      </div>
+      <div id="rhs">
+        <div class="start">
+          <button class="rhs" onclick="move_piece(this)">R</button>
+          <button class="rhs" onclick="move_piece(this)">R</button>
+          <button class="rhs" onclick="move_piece(this)">R</button>
+          <button class="rhs" onclick="move_piece(this)">R</button>
+          <button class="rhs" onclick="move_piece(this)">R</button>
+          <button class="rhs" onclick="move_piece(this)">R</button>
+          <button class="rhs" onclick="move_piece(this)">R</button>
+        </div>
+        <div class="finished">
+        </div>
+      </div>
+      <div class="board">
+        <div id="L4" class="safespace"></div>
+        <div id="5" class="battlefield"></div>
+        <div id="R4" class="safespace"></div>
+
+        <div id="L3" class="battlefield"></div>
+        <div id="6" class="battlefield"></div>
+        <div id="R3" class="battlefield"></div>
+
+        <div id="L2" class="battlefield"></div>
+        <div id="7" class="battlefield"></div>
+        <div id="R2" class="battlefield"></div>
+
+        <div id="L1" class="battlefield"></div>
+        <div id="8" class="safespace"></div>
+        <div id="R1" class="battlefield"></div>
+
+        <div></div>
+        <div id="9" class="battlefield"></div>
+        <div></div>
+
+        <div></div>
+        <div id="10" class="battlefield"></div>
+        <div></div>
+
+        <div id="L14" class="safespace"></div>
+        <div id="11" class="battlefield"></div>
+        <div id="R14" class="safespace"></div>
+
+        <div id="L13" class="battlefield"></div>
+        <div id="12" class="battlefield"></div>
+        <div id="R13" class="battlefield"></div>
+      </div>
+    </main>
+  </body>
+</html>
